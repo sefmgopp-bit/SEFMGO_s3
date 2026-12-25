@@ -1,50 +1,101 @@
 <!DOCTYPE html>
-<html><head>
-<title>PS4 Exploit Host by GamerHack</title>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مطور سيف حيدر طاهر - PS4 Exploit Host</title>
 <link rel="stylesheet" href="style.css">
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        background: #0d0d0d url('Sefmgo.jpg') no-repeat center center fixed;
+        background-size: cover;
+        color: #ffffff;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        text-align: center;
+        direction: rtl;
+        min-height: 100vh;
+        box-sizing: border-box;
+    }
+
+    body::before {
+        content: "";
+        position: fixed;
+        top: 0; left: 0; right: 0; bottom: 0;
+        background: rgba(0, 0, 0, 0.68);
+        z-index: -1;
+    }
+
+    #msgs {
+        font-size: 32px;
+        color: #ff2b2b;
+        text-shadow: 0 0 14px rgba(255, 43, 43, 0.7);
+        margin-top: 24px;
+        font-weight: bold;
+    }
+
+    hr {
+        width: 80%;
+        height: 2px;
+        border: none;
+        background: linear-gradient(to right, transparent, #ff2b2b, transparent);
+        margin: 15px auto;
+    }
+
+    .dev-credit {
+        margin-top: 78px;
+        font-size: 26px;
+        color: #ff2b2b;
+        text-shadow: 0 0 10px rgba(255, 43, 43, 0.5);
+        font-weight: bold;
+    }
+
+    #crypto {
+        display: none;
+    }
+</style>
 </head>
 <body>
 <script>
-var histlength=history.length;history.go(-histlength 2);
+var histlength = history.length;
+if (histlength > 1) {
+    history.go(-(histlength - 1));
+}
 </script>
-<h1 id=msgs>PS4 Exploit Host by GamerHack</h1>
+
+<h1 id="msgs">مطور سيف حيدر طاهر</h1>
 <hr>
 <br>
-<div id=menu>
-<h1 style="font-size: 18px;color: yellow;">Select Your Firmware</h1>
-<button class="btn btn-multi" onmouseover="msgs.innerHTML='PS4 GoldHEN Host for 5.05 and 7.00 to 14.02 FW - (Auto Exploit Selection)'" onmouseout="msgs.innerHTML='PS4 Exploit Host by GamerHack'" onclick="location.replace('g2all/index.html')"> GoldHEN Multi FW </button>
-<button class="btn" onmouseover="msgs.innerHTML='PS4 5.05 FW Host v2.5'" onmouseout="msgs.innerHTML='PS4 Exploit Host by GamerHack'" onclick="location.replace('505/index.html')"> 5.05 FW v2.5 </button>
-<a href="672goldhen/index.html"><button class="btn" onmouseover="msgs.innerHTML='PS4 6.72 FW GoldHEN Host'" onmouseout="msgs.innerHTML='PS4 Exploit Host by GamerHack'"> 6.72 FW GoldHEN </button></a>
-<a href="672/index.html"><button class="btn" onmouseover="msgs.innerHTML='PS4 6.72 FW Host v3.0'" onmouseout="msgs.innerHTML='PS4 Exploit Host by GamerHack'"> 6.72 FW v3.0 </button></a>
-<br>
-<a href="900goldhen/index.html"><button class="btn" onmouseover="msgs.innerHTML='PS4 9.00 FW GoldHEN Host - (FontFaceSet Webkit)'" onmouseout="msgs.innerHTML='PS4 Exploit Host by GamerHack'"> 9.00 FW GoldHEN </button></a>
-<a href="900v3/index.html"><button class="btn" onmouseover="msgs.innerHTML='PS4 9.00 FW Host v3.0 - (FontFaceSet Webkit)'" onmouseout="msgs.innerHTML='PS4 Exploit Host by GamerHack'"> 9.00 FW v3.0 </button></a>
-<br>
-<button class="btn" onmouseover="msgs.innerHTML='Restore a Host to User&#8217;s Guide without using DNS'" onmouseout="msgs.innerHTML='PS4 Exploit Host by GamerHack'" onclick="location.replace('restore/index.html')"> Restore Host </button>
-<br>
-<button class="btn btn-onln" onmouseover="msgs.innerHTML='If you like my work you can support me with a donation.'" onmouseout="msgs.innerHTML='PS4 Exploit Host by GamerHack'" onclick="donations()" style="margin-top: 137px;margin-bottom: 77px;width: 468px;"> For Donations (Only in Cryptocurrencies) </button>
-<h1 style="margin-top: 78px;">Designed by:<a href="https://twitter.com/GamerHack93" style="color: #f31414;margin-left: 10px;margin-right: 10px;">@GamerHack93</a>A special thanks to all the devs on the scene.</h1>
+
+<div id="menu">
+    <h1 style="font-size: 18px; color: yellow;">Select Your Firmware</h1>
+    <button class="btn btn-multi" onmouseover="msgs.innerHTML='PS4 GoldHEN Host for 5.05 and 7.00 to 14.02 FW - (Auto Exploit Selection)'" onmouseout="msgs.innerHTML='مطور سيف حيدر طاهر'" onclick="location.replace('g2all/index.html')"> GoldHEN Multi FW </button>
+    <button class="btn" onmouseover="msgs.innerHTML='PS4 5.05 FW Host v2.5'" onmouseout="msgs.innerHTML='مطور سيف حيدر طاهر'" onclick="location.replace('505/index.html')"> 5.05 FW v2.5 </button>
+    <a href="672goldhen/index.html"><button class="btn" onmouseover="msgs.innerHTML='PS4 6.72 FW GoldHEN Host'" onmouseout="msgs.innerHTML='مطور سيف حيدر طاهر'"> 6.72 FW GoldHEN </button></a>
+    <a href="672/index.html"><button class="btn" onmouseover="msgs.innerHTML='PS4 6.72 FW Host v3.0'" onmouseout="msgs.innerHTML='مطور سيف حيدر طاهر'"> 6.72 FW v3.0 </button></a>
+    <br>
+    <a href="900goldhen/index.html"><button class="btn" onmouseover="msgs.innerHTML='PS4 9.00 FW GoldHEN Host - (FontFaceSet Webkit)'" onmouseout="msgs.innerHTML='مطور سيف حيدر طاهر'"> 9.00 FW GoldHEN </button></a>
+    <a href="900v3/index.html"><button class="btn" onmouseover="msgs.innerHTML='PS4 9.00 FW Host v3.0 - (FontFaceSet Webkit)'" onmouseout="msgs.innerHTML='مطور سيف حيدر طاهر'"> 9.00 FW v3.0 </button></a>
+    <br>
+    <button class="btn" onmouseover="msgs.innerHTML='Restore a Host to User&#8217;s Guide without using DNS'" onmouseout="msgs.innerHTML='مطور سيف حيدر طاهر'" onclick="location.replace('restore/index.html')"> Restore Host </button>
+    <br>
+    <h1 class="dev-credit">مطور سيف حيدر طاهر</h1>
 </div>
-<div id=crypto>
-<h1 style="font-size: 18px;color: yellow;">Donate with Bitcoin (BTC):</h1>
-<img src="btc.jpg" width="150" height="150">
-<br>
-<h1 style="font-size: 18px;">bc1q6cnsykmvem6zgw8wag3ygee0jkhtxj6rkp2nrm</h1>
-<br>
-<h1 style="font-size: 18px;color: yellow;">Donate with Ethereum (ETH):</h1>
-<img src="eth.jpg" width="150" height="150">
-<h1 style="font-size: 18px;">0x7Ae1825ddE196925dB8B7832F436cA0eAeaF932c</h1>
-<button class="btn" onclick="load_menu()"> Return </button>
+
+<div id="crypto">
+    <button class="btn" onclick="load_menu()"> Return </button>
 </div>
+
 <script>
-function donations(){
-document.getElementById("crypto").style.display = "block";
-document.getElementById("menu").style.display = "none";
+function donations() {
+    document.getElementById("crypto").style.display = "block";
+    document.getElementById("menu").style.display = "none";
 }
 
-function load_menu(){
-document.getElementById("menu").style.display = "block";
-document.getElementById("crypto").style.display = "none";
+function load_menu() {
+    document.getElementById("menu").style.display = "block";
+    document.getElementById("crypto").style.display = "none";
 }
 </script>
 </body>
